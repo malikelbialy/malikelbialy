@@ -18,6 +18,7 @@ Freelance developer, born in 2012, working between **Tanta, Egypt** and **Riyadh
 
 ## Featured
 
+- **Hum Hum (هم هم)**: a cooking and recipe app I built at 13, [featured by iSchool](https://www.facebook.com/iSchoolTech/videos/905256475922361/) in June 2026
 - [**Loka Vision Pro**](https://github.com/malikelbialy/Loka_Vision_Pro): turns a phone in a VR viewer into a mixed-reality headset, with camera passthrough and floating app windows
 
 ## Client work
